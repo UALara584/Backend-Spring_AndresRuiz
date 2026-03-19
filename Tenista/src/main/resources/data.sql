@@ -1,0 +1,10 @@
+INSERT INTO tenistas (rank_position, player, country, points, move) VALUES (1, 'Carlos Alcaraz', 'ESP', 13550, 0);
+INSERT INTO tenistas (rank_position, player, country, points, move) VALUES (2, 'Jannik Sinner', 'ITA', 10400, 0);
+INSERT INTO tenistas (rank_position, player, country, points, move) VALUES (3, 'Novak Djokovic', 'SRB', 5280, 0);
+INSERT INTO tenistas (rank_position, player, country, points, move) VALUES (4, 'Alexander Zverev', 'GER', 4555, 0);
+INSERT INTO tenistas (rank_position, player, country, points, move) VALUES (5, 'Lorenzo Musetti', 'ITA', 4405, 0);
+INSERT INTO tenistas (rank_position, player, country, points, move) VALUES (6, 'Alex de Minaur', 'AUS', 4235, 0);
+INSERT INTO tenistas (rank_position, player, country, points, move) VALUES (7, 'Taylor Fritz', 'USA', 4220, 1);
+INSERT INTO tenistas (rank_position, player, country, points, move) VALUES (8, 'Félix Auger-Aliassime', 'CAN', 4080, 1);
+INSERT INTO tenistas (rank_position, player, country, points, move) VALUES (9, 'Ben Shelton', 'USA', 4050, 0);
+INSERT INTO tenistas (rank_position, player, country, points, move) VALUES (10, 'Alexander Bublik', 'KAZ', 3405, 0);
